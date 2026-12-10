@@ -1,0 +1,4 @@
+
+# Skills installed fresh each run by the Content Researcher
+.claude/
+skills-lock.json
